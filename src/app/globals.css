@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Storyline';
+  src: url('/the storyline.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Roadster';
+  src: url('/ROADSTER.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Bringbold';
+  src: url('/Bringbold Nineties Demo.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --color-primary-blue: #00BBF9;
+  --color-mint: #00F5D4;
+  --color-yellow: #FEE440;
+  --color-pink: #F15BB5;
+  --color-purple: #9B5DE5;
+
+  --radius-card: 24px;
+
+  --font-bringbold: "Bringbold", sans-serif;
+  --font-roadster: "Roadster", sans-serif;
+  --font-storyline: "Storyline", sans-serif;
+
+  --font-heading: var(--font-roadster), sans-serif;
+  --font-body: var(--font-inter), sans-serif;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #111827;
+  --card: #ffffff;
+  --border: #e5e7eb;
+}
+
+* {
+  border-color: var(--border);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
